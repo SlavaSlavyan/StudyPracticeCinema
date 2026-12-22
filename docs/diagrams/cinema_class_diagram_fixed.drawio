@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mxfile host="app.diagrams.net" modified="2026-12-22T18:15:00.000Z" agent="Mozilla/5.0" version="24.7.17" type="device">
+  <diagram id="cinema-class-diagram" name="Диаграмма классов — CinemaApp.Core">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1950" pageHeight="1480" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="&lt;b&gt;ДИАГРАММА КЛАССОВ (UML CLASS DIAGRAM) — CinemaApp.Core&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:13px; color:#555555;'&gt;Информационная система «Кинотеатр» • C# (без WPF-слоя) • Учебная практика по ПМ 01&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=18;fontColor=#1A1A1A;" vertex="1" parent="1">
+          <mxGeometry x="320" y="15" width="1300" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="pkg_models" value="&lt;b&gt;Models &amp;amp; Enums&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=14;spacingTop=8;fontSize=13;strokeWidth=1.5;dashed=1;fillColor=#F3F8FE;strokeColor=#99BADD;fontColor=#1A3A5C;" vertex="1" parent="1">
+          <mxGeometry x="40" y="80" width="1350" height="290" as="geometry"/>
+        </mxCell>
+        <mxCell id="pkg_exceptions" value="&lt;b&gt;Exceptions&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=14;spacingTop=8;fontSize=13;strokeWidth=1.5;dashed=1;fillColor=#FDF2F2;strokeColor=#E0A3A3;fontColor=#7A1C1C;" vertex="1" parent="1">
+          <mxGeometry x="1420" y="80" width="480" height="290" as="geometry"/>
+        </mxCell>
+        <mxCell id="pkg_repos" value="&lt;b&gt;Repositories&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=14;spacingTop=8;fontSize=13;strokeWidth=1.5;dashed=1;fillColor=#F2FAF3;strokeColor=#98C99E;fontColor=#1D4B24;" vertex="1" parent="1">
+          <mxGeometry x="40" y="400" width="1860" height="480" as="geometry"/>
+        </mxCell>
+        <mxCell id="pkg_services" value="&lt;b&gt;Services&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=14;spacingTop=8;fontSize=13;strokeWidth=1.5;dashed=1;fillColor=#FFF9F0;strokeColor=#E5B887;fontColor=#663C00;" vertex="1" parent="1">
+          <mxGeometry x="40" y="910" width="1170" height="520" as="geometry"/>
+        </mxCell>
+        <mxCell id="pkg_validation" value="&lt;b&gt;Validation&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=14;spacingTop=8;fontSize=13;strokeWidth=1.5;dashed=1;fillColor=#F6F2FD;strokeColor=#B79EE0;fontColor=#3B1E66;" vertex="1" parent="1">
+          <mxGeometry x="1240" y="910" width="350" height="520" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_user" value="&lt;b&gt;User&lt;/b&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.5;fontSize=12;fontColor=#1A1A1A;" vertex="1" parent="1">
+          <mxGeometry x="75" y="130" width="250" height="116" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_user_attrs" value="+ Login : string&lt;br&gt;+ Password : string" style="text;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontColor=#222222;" vertex="1" parent="cls_user">
+          <mxGeometry x="0" y="30" width="250" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_user_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#6C8EBF;" vertex="1" parent="cls_user">
+          <mxGeometry x="0" y="78" width="250" height="8" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_user_meths" value="+ User(login : string, password : string)" style="text;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontColor=#222222;" vertex="1" parent="cls_user">
+          <mxGeometry x="0" y="86" width="250" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_film" value="&lt;b&gt;Film&lt;/b&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.5;fontSize=12;fontColor=#1A1A1A;" vertex="1" parent="1">
+          <mxGeometry x="400" y="120" width="260" height="202" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_film_attrs" value="+ Id : int&lt;br&gt;+ Title : string&lt;br&gt;+ Genre : string&lt;br&gt;+ Director : string&lt;br&gt;+ DurationMinutes : int&lt;br&gt;+ AgeRating : AgeRating&lt;br&gt;+ TicketPrice : decimal" style="text;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontColor=#222222;" vertex="1" parent="cls_film">
+          <mxGeometry x="0" y="30" width="260" height="138" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_film_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#6C8EBF;" vertex="1" parent="cls_film">
+          <mxGeometry x="0" y="168" width="260" height="8" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_film_meths" value="" style="text;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontColor=#222222;" vertex="1" parent="cls_film">
+          <mxGeometry x="0" y="176" width="260" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_age_rating" value="&lt;font style='font-size:10px; font-weight:normal;'&gt;&amp;lt;&amp;lt;enumeration&amp;gt;&amp;gt;&lt;/font&gt;&lt;br&gt;&lt;b&gt;AgeRating&lt;/b&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;strokeWidth=1.5;fontSize=12;fontColor=#1A1A1A;" vertex="1" parent="1">
+          <mxGeometry x="740" y="130" width="220" height="146" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_age_rating_attrs" value="ZeroPlus = 0 // 0+&lt;br&gt;SixPlus = 6 // 6+&lt;br&gt;TwelvePlus = 12 // 12+&lt;br&gt;SixteenPlus = 16 // 16+&lt;br&gt;EighteenPlus = 18 // 18+" style="text;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontColor=#222222;" vertex="1" parent="cls_age_rating">
+          <mxGeometry x="0" y="44" width="220" height="102" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_session" value="&lt;b&gt;Session&lt;/b&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.5;fontSize=12;fontColor=#1A1A1A;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="120" width="270" height="202" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_session_attrs" value="+ Id : int&lt;br&gt;+ FilmId : int&lt;br&gt;+ FilmTitle : string&lt;br&gt;+ SessionDate : DateTime&lt;br&gt;+ StartTime : TimeSpan&lt;br&gt;+ Hall : string&lt;br&gt;+ FreeSeats : int" style="text;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontColor=#222222;" vertex="1" parent="cls_session">
+          <mxGeometry x="0" y="30" width="270" height="138" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_session_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#6C8EBF;" vertex="1" parent="cls_session">
+          <mxGeometry x="0" y="168" width="270" height="8" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_session_meths" value="" style="text;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontColor=#222222;" vertex="1" parent="cls_session">
+          <mxGeometry x="0" y="176" width="270" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_app_exception" value="&lt;b&gt;AppException : Exception&lt;/b&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;strokeWidth=1.5;fontSize=12;fontColor=#1A1A1A;" vertex="1" parent="1">
+          <mxGeometry x="1460" y="145" width="400" height="116" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_app_exception_attrs" value="+ UserMessage : string" style="text;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontColor=#222222;" vertex="1" parent="cls_app_exception">
+          <mxGeometry x="0" y="30" width="400" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_app_exception_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#B85450;" vertex="1" parent="cls_app_exception">
+          <mxGeometry x="0" y="60" width="400" height="8" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_app_exception_meths" value="+ AppException(userMessage : string)&lt;br&gt;+ AppException(userMessage : string, inner : Exception)" style="text;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontColor=#222222;" vertex="1" parent="cls_app_exception">
+          <mxGeometry x="0" y="68" width="400" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="if_repo" value="&lt;font style='font-size:10px; font-weight:normal;'&gt;&amp;lt;&amp;lt;interface&amp;gt;&amp;gt;&lt;/font&gt;&lt;br&gt;&lt;b&gt;IRepository&amp;lt;T&amp;gt;&lt;/b&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;strokeWidth=1.5;fontSize=12;fontColor=#1A1A1A;" vertex="1" parent="1">
+          <mxGeometry x="520" y="445" width="290" height="164" as="geometry"/>
+        </mxCell>
+        <mxCell id="if_repo_meths" value="+ GetAll() : List&amp;lt;T&amp;gt;&lt;br&gt;+ GetById(id : int) : T?&lt;br&gt;+ Add(item : T) : void&lt;br&gt;+ Update(item : T) : void&lt;br&gt;+ Delete(id : int) : void&lt;br&gt;+ SaveChanges() : void" style="text;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontColor=#222222;" vertex="1" parent="if_repo">
+          <mxGeometry x="0" y="44" width="290" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_json_repo" value="&lt;font style='font-size:10px; font-weight:normal;'&gt;&amp;lt;&amp;lt;abstract&amp;gt;&amp;gt;&lt;/font&gt;&lt;br&gt;&lt;b&gt;JsonRepository&amp;lt;T&amp;gt;&lt;/b&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;strokeWidth=1.5;fontSize=12;fontColor=#1A1A1A;" vertex="1" parent="1">
+          <mxGeometry x="1060" y="435" width="310" height="256" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_json_repo_attrs" value="# _filePath : string&lt;br&gt;# _items : List&amp;lt;T&amp;gt;" style="text;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontColor=#222222;" vertex="1" parent="cls_json_repo">
+          <mxGeometry x="0" y="44" width="310" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_json_repo_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#82B366;" vertex="1" parent="cls_json_repo">
+          <mxGeometry x="0" y="92" width="310" height="8" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_json_repo_meths" value="+ JsonRepository(filePath : string)&lt;br&gt;+ GetAll() : List&amp;lt;T&amp;gt;&lt;br&gt;+ GetById(id : int) : T?&lt;br&gt;+ Add(item : T) : void&lt;br&gt;+ Update(item : T) : void&lt;br&gt;+ Delete(id : int) : void&lt;br&gt;+ SaveChanges() : void&lt;br&gt;# LoadFromFile() : void" style="text;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontColor=#222222;" vertex="1" parent="cls_json_repo">
+          <mxGeometry x="0" y="100" width="310" height="156" as="geometry"/>
+        </mxCell>
+        <mxCell id="if_film_repo" value="&lt;font style='font-size:10px; font-weight:normal;'&gt;&amp;lt;&amp;lt;interface&amp;gt;&amp;gt;&lt;/font&gt;&lt;br&gt;&lt;b&gt;IFilmRepository&lt;/b&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;strokeWidth=1.5;fontSize=12;fontColor=#1A1A1A;" vertex="1" parent="1">
+          <mxGeometry x="100" y="725" width="290" height="74" as="geometry"/>
+        </mxCell>
+        <mxCell id="if_film_repo_meths" value="+ ExistsByTitle(title : string) : bool" style="text;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontColor=#222222;" vertex="1" parent="if_film_repo">
+          <mxGeometry x="0" y="44" width="290" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_film_repo" value="&lt;b&gt;FilmRepository&lt;/b&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;strokeWidth=1.5;fontSize=12;fontColor=#1A1A1A;" vertex="1" parent="1">
+          <mxGeometry x="500" y="720" width="290" height="112" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_film_repo_attrs" value="" style="text;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontColor=#222222;" vertex="1" parent="cls_film_repo">
+          <mxGeometry x="0" y="30" width="290" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_film_repo_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#82B366;" vertex="1" parent="cls_film_repo">
+          <mxGeometry x="0" y="56" width="290" height="8" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_film_repo_meths" value="+ FilmRepository(filePath : string)&lt;br&gt;+ ExistsByTitle(title : string) : bool" style="text;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontColor=#222222;" vertex="1" parent="cls_film_repo">
+          <mxGeometry x="0" y="64" width="290" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="if_sess_repo" value="&lt;font style='font-size:10px; font-weight:normal;'&gt;&amp;lt;&amp;lt;interface&amp;gt;&amp;gt;&lt;/font&gt;&lt;br&gt;&lt;b&gt;ISessionRepository&lt;/b&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;strokeWidth=1.5;fontSize=12;fontColor=#1A1A1A;" vertex="1" parent="1">
+          <mxGeometry x="940" y="725" width="320" height="74" as="geometry"/>
+        </mxCell>
+        <mxCell id="if_sess_repo_meths" value="+ GetByFilmId(filmId : int) : List&amp;lt;Session&amp;gt;" style="text;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontColor=#222222;" vertex="1" parent="if_sess_repo">
+          <mxGeometry x="0" y="44" width="320" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_sess_repo" value="&lt;b&gt;SessionRepository&lt;/b&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;strokeWidth=1.5;fontSize=12;fontColor=#1A1A1A;" vertex="1" parent="1">
+          <mxGeometry x="1420" y="720" width="330" height="112" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_sess_repo_attrs" value="" style="text;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontColor=#222222;" vertex="1" parent="cls_sess_repo">
+          <mxGeometry x="0" y="30" width="330" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_sess_repo_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#82B366;" vertex="1" parent="cls_sess_repo">
+          <mxGeometry x="0" y="56" width="330" height="8" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_sess_repo_meths" value="+ SessionRepository(filePath : string)&lt;br&gt;+ GetByFilmId(filmId : int) : List&amp;lt;Session&amp;gt;" style="text;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontColor=#222222;" vertex="1" parent="cls_sess_repo">
+          <mxGeometry x="0" y="64" width="330" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="if_auth_srv" value="&lt;font style='font-size:10px; font-weight:normal;'&gt;&amp;lt;&amp;lt;interface&amp;gt;&amp;gt;&lt;/font&gt;&lt;br&gt;&lt;b&gt;IAuthService&lt;/b&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#FFE6CC;strokeColor=#D79B00;strokeWidth=1.5;fontSize=12;fontColor=#1A1A1A;" vertex="1" parent="1">
+          <mxGeometry x="70" y="960" width="310" height="74" as="geometry"/>
+        </mxCell>
+        <mxCell id="if_auth_srv_meths" value="+ Login(login : string, password : string) : bool" style="text;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontColor=#222222;" vertex="1" parent="if_auth_srv">
+          <mxGeometry x="0" y="44" width="310" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_auth_srv" value="&lt;b&gt;AuthService&lt;/b&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#FFE6CC;strokeColor=#D79B00;strokeWidth=1.5;fontSize=12;fontColor=#1A1A1A;" vertex="1" parent="1">
+          <mxGeometry x="70" y="1140" width="310" height="116" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_auth_srv_attrs" value="- _defaultUser : User  // kino / kin" style="text;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontColor=#222222;" vertex="1" parent="cls_auth_srv">
+          <mxGeometry x="0" y="30" width="310" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_auth_srv_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#D79B00;" vertex="1" parent="cls_auth_srv">
+          <mxGeometry x="0" y="60" width="310" height="8" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_auth_srv_meths" value="+ AuthService()&lt;br&gt;+ Login(login : string, password : string) : bool" style="text;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontColor=#222222;" vertex="1" parent="cls_auth_srv">
+          <mxGeometry x="0" y="68" width="310" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="if_film_srv" value="&lt;font style='font-size:10px; font-weight:normal;'&gt;&amp;lt;&amp;lt;interface&amp;gt;&amp;gt;&lt;/font&gt;&lt;br&gt;&lt;b&gt;IFilmService&lt;/b&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#FFE6CC;strokeColor=#D79B00;strokeWidth=1.5;fontSize=12;fontColor=#1A1A1A;" vertex="1" parent="1">
+          <mxGeometry x="430" y="960" width="310" height="128" as="geometry"/>
+        </mxCell>
+        <mxCell id="if_film_srv_meths" value="+ GetAll() : List&amp;lt;Film&amp;gt;&lt;br&gt;+ Add(film : Film) : ValidationResult&lt;br&gt;+ Update(film : Film) : ValidationResult&lt;br&gt;+ Delete(id : int) : void" style="text;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontColor=#222222;" vertex="1" parent="if_film_srv">
+          <mxGeometry x="0" y="44" width="310" height="84" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_film_srv" value="&lt;b&gt;FilmService&lt;/b&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#FFE6CC;strokeColor=#D79B00;strokeWidth=1.5;fontSize=12;fontColor=#1A1A1A;" vertex="1" parent="1">
+          <mxGeometry x="430" y="1180" width="310" height="170" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_film_srv_attrs" value="- _filmRepository : IFilmRepository" style="text;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontColor=#222222;" vertex="1" parent="cls_film_srv">
+          <mxGeometry x="0" y="30" width="310" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_film_srv_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#D79B00;" vertex="1" parent="cls_film_srv">
+          <mxGeometry x="0" y="60" width="310" height="8" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_film_srv_meths" value="+ FilmService(repo : IFilmRepository)&lt;br&gt;+ GetAll() : List&amp;lt;Film&amp;gt;&lt;br&gt;+ Add(film : Film) : ValidationResult&lt;br&gt;+ Update(film : Film) : ValidationResult&lt;br&gt;+ Delete(id : int) : void" style="text;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontColor=#222222;" vertex="1" parent="cls_film_srv">
+          <mxGeometry x="0" y="68" width="310" height="102" as="geometry"/>
+        </mxCell>
+        <mxCell id="if_sess_srv" value="&lt;font style='font-size:10px; font-weight:normal;'&gt;&amp;lt;&amp;lt;interface&amp;gt;&amp;gt;&lt;/font&gt;&lt;br&gt;&lt;b&gt;ISessionService&lt;/b&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#FFE6CC;strokeColor=#D79B00;strokeWidth=1.5;fontSize=12;fontColor=#1A1A1A;" vertex="1" parent="1">
+          <mxGeometry x="795" y="960" width="355" height="128" as="geometry"/>
+        </mxCell>
+        <mxCell id="if_sess_srv_meths" value="+ GetAll() : List&amp;lt;Session&amp;gt;&lt;br&gt;+ Add(session : Session) : ValidationResult&lt;br&gt;+ Update(session : Session) : ValidationResult&lt;br&gt;+ Delete(id : int) : void" style="text;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontColor=#222222;" vertex="1" parent="if_sess_srv">
+          <mxGeometry x="0" y="44" width="355" height="84" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_sess_srv" value="&lt;b&gt;SessionService&lt;/b&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#FFE6CC;strokeColor=#D79B00;strokeWidth=1.5;fontSize=12;fontColor=#1A1A1A;" vertex="1" parent="1">
+          <mxGeometry x="795" y="1180" width="385" height="188" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_sess_srv_attrs" value="- _sessionRepository : ISessionRepository&lt;br&gt;- _filmRepository : IFilmRepository" style="text;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontColor=#222222;" vertex="1" parent="cls_sess_srv">
+          <mxGeometry x="0" y="30" width="385" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_sess_srv_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#D79B00;" vertex="1" parent="cls_sess_srv">
+          <mxGeometry x="0" y="78" width="385" height="8" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_sess_srv_meths" value="+ SessionService(sRepo : ISessionRepository, fRepo : IFilmRepository)&lt;br&gt;+ GetAll() : List&amp;lt;Session&amp;gt;&lt;br&gt;+ Add(session : Session) : ValidationResult&lt;br&gt;+ Update(session : Session) : ValidationResult&lt;br&gt;+ Delete(id : int) : void" style="text;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontColor=#222222;" vertex="1" parent="cls_sess_srv">
+          <mxGeometry x="0" y="86" width="385" height="102" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_val_result" value="&lt;b&gt;ValidationResult&lt;/b&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;strokeWidth=1.5;fontSize=12;fontColor=#1A1A1A;" vertex="1" parent="1">
+          <mxGeometry x="1265" y="960" width="300" height="134" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_val_result_attrs" value="+ IsValid : bool&lt;br&gt;+ Errors : Dictionary&amp;lt;string, string&amp;gt;" style="text;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontColor=#222222;" vertex="1" parent="cls_val_result">
+          <mxGeometry x="0" y="30" width="300" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_val_result_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#9673A6;" vertex="1" parent="cls_val_result">
+          <mxGeometry x="0" y="78" width="300" height="8" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_val_result_meths" value="+ AddError(field : string, msg : string) : void&lt;br&gt;+ Ok() : ValidationResult" style="text;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontColor=#222222;" vertex="1" parent="cls_val_result">
+          <mxGeometry x="0" y="86" width="300" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_val_rules" value="&lt;font style='font-size:10px; font-weight:normal;'&gt;&amp;lt;&amp;lt;static&amp;gt;&amp;gt;&lt;/font&gt;&lt;br&gt;&lt;b&gt;ValidationRules&lt;/b&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;strokeWidth=1.5;fontSize=12;fontColor=#1A1A1A;" vertex="1" parent="1">
+          <mxGeometry x="1265" y="1170" width="300" height="184" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_val_rules_attrs" value="+ MinDuration : int = 30&lt;br&gt;+ MaxDuration : int = 300&lt;br&gt;+ MinPrice : decimal = 100&lt;br&gt;+ MaxPrice : decimal = 2000" style="text;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontColor=#222222;" vertex="1" parent="cls_val_rules">
+          <mxGeometry x="0" y="44" width="300" height="84" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_val_rules_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#9673A6;" vertex="1" parent="cls_val_rules">
+          <mxGeometry x="0" y="128" width="300" height="8" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_val_rules_meths" value="+ ValidateFilm(film : Film) : ValidationResult&lt;br&gt;+ ValidateSession(session : Session) : ValidationResult" style="text;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontColor=#222222;" vertex="1" parent="cls_val_rules">
+          <mxGeometry x="0" y="136" width="300" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="legend_box" value="&lt;b&gt;Условные обозначения UML&lt;/b&gt;&lt;br&gt;&lt;br&gt;━━▷  Наследование (Generalization)&lt;br&gt;┈┈▷  Реализация интерфейса (Realization)&lt;br&gt;◆━━  Композиция (часть не живёт без целого)&lt;br&gt;◇──&amp;gt; Агрегация (ссылка на зависимость / DI)&lt;br&gt;───&amp;gt; Ассоциация (связь между моделями)&lt;br&gt;┈┈┈&amp;gt; Зависимость (использует / бросает)&lt;br&gt;&lt;br&gt;&lt;b&gt;Модификаторы доступа:&lt;/b&gt;&lt;br&gt;+ public &amp;nbsp;&amp;nbsp; - private &amp;nbsp;&amp;nbsp; # protected" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=12;spacingTop=10;fillColor=#FAFAFA;strokeColor=#BDBDBD;strokeWidth=1.5;fontSize=11;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="1620" y="960" width="280" height="250" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_film_age" value="" style="startArrow=diamondThin;startFill=1;startSize=12;endArrow=none;html=1;strokeColor=#333333;strokeWidth=1.4;edgeStyle=orthogonalEdgeStyle;rounded=1;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cls_film" target="cls_age_rating">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_sess_film" value="1..*  →  1" style="endArrow=open;endSize=10;html=1;strokeColor=#333333;strokeWidth=1.4;edgeStyle=orthogonalEdgeStyle;rounded=1;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cls_session" target="cls_film">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1175" y="355"/>
+              <mxPoint x="530" y="355"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_json_irepo" value="" style="endArrow=block;endFill=0;endSize=12;dashed=1;html=1;strokeColor=#2B5B84;strokeWidth=1.4;edgeStyle=orthogonalEdgeStyle;rounded=1;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cls_json_repo" target="if_repo">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_iffilm_irepo" value="&amp;lt;Film&amp;gt;" style="endArrow=block;endFill=0;endSize=12;html=1;strokeColor=#333333;strokeWidth=1.4;edgeStyle=orthogonalEdgeStyle;rounded=1;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="if_film_repo" target="if_repo">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="245" y="675"/>
+              <mxPoint x="620" y="675"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_ifsess_irepo" value="&amp;lt;Session&amp;gt;" style="endArrow=block;endFill=0;endSize=12;html=1;strokeColor=#333333;strokeWidth=1.4;edgeStyle=orthogonalEdgeStyle;rounded=1;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="if_sess_repo" target="if_repo">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1040" y="675"/>
+              <mxPoint x="710" y="675"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_filmrepo_if" value="" style="endArrow=block;endFill=0;endSize=12;dashed=1;html=1;strokeColor=#2B5B84;strokeWidth=1.4;edgeStyle=orthogonalEdgeStyle;rounded=1;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cls_film_repo" target="if_film_repo">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_filmrepo_json" value="&amp;lt;Film&amp;gt;" style="endArrow=block;endFill=0;endSize=12;html=1;strokeColor=#333333;strokeWidth=1.4;edgeStyle=orthogonalEdgeStyle;rounded=1;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cls_film_repo" target="cls_json_repo">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="645" y="695"/>
+              <mxPoint x="1180" y="695"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_sessrepo_if" value="" style="endArrow=block;endFill=0;endSize=12;dashed=1;html=1;strokeColor=#2B5B84;strokeWidth=1.4;edgeStyle=orthogonalEdgeStyle;rounded=1;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cls_sess_repo" target="if_sess_repo">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_sessrepo_json" value="&amp;lt;Session&amp;gt;" style="endArrow=block;endFill=0;endSize=12;html=1;strokeColor=#333333;strokeWidth=1.4;edgeStyle=orthogonalEdgeStyle;rounded=1;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cls_sess_repo" target="cls_json_repo">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1585" y="680"/>
+              <mxPoint x="1260" y="680"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_json_exc" value="&amp;lt;&amp;lt;throws&amp;gt;&amp;gt;" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#666666;strokeWidth=1.3;edgeStyle=orthogonalEdgeStyle;rounded=1;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cls_json_repo" target="cls_app_exception">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1660" y="540"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_auth_if" value="" style="endArrow=block;endFill=0;endSize=12;dashed=1;html=1;strokeColor=#2B5B84;strokeWidth=1.4;edgeStyle=orthogonalEdgeStyle;rounded=1;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cls_auth_srv" target="if_auth_srv">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_filmsrv_if" value="" style="endArrow=block;endFill=0;endSize=12;dashed=1;html=1;strokeColor=#2B5B84;strokeWidth=1.4;edgeStyle=orthogonalEdgeStyle;rounded=1;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cls_film_srv" target="if_film_srv">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_sesssrv_if" value="" style="endArrow=block;endFill=0;endSize=12;dashed=1;html=1;strokeColor=#2B5B84;strokeWidth=1.4;edgeStyle=orthogonalEdgeStyle;rounded=1;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cls_sess_srv" target="if_sess_srv">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_auth_user" value="" style="startArrow=diamondThin;startFill=1;startSize=12;endArrow=none;html=1;strokeColor=#333333;strokeWidth=1.4;edgeStyle=orthogonalEdgeStyle;rounded=1;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cls_auth_srv" target="cls_user">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="20" y="1200"/>
+              <mxPoint x="20" y="190"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_filmsrv_repo" value="" style="startArrow=diamondThin;startFill=0;startSize=12;endArrow=open;endSize=10;html=1;strokeColor=#4D4D4D;strokeWidth=1.4;edgeStyle=orthogonalEdgeStyle;rounded=1;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cls_film_srv" target="if_film_repo">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="405" y="1270"/>
+              <mxPoint x="405" y="860"/>
+              <mxPoint x="245" y="860"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_sesssrv_srepo" value="" style="startArrow=diamondThin;startFill=0;startSize=12;endArrow=open;endSize=10;html=1;strokeColor=#4D4D4D;strokeWidth=1.4;edgeStyle=orthogonalEdgeStyle;rounded=1;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cls_sess_srv" target="if_sess_repo">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1195" y="1250"/>
+              <mxPoint x="1195" y="860"/>
+              <mxPoint x="1100" y="860"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_sesssrv_frepo" value="" style="startArrow=diamondThin;startFill=0;startSize=12;endArrow=open;endSize=10;html=1;strokeColor=#4D4D4D;strokeWidth=1.4;edgeStyle=orthogonalEdgeStyle;rounded=1;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cls_sess_srv" target="if_film_repo">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="770" y="1270"/>
+              <mxPoint x="770" y="890"/>
+              <mxPoint x="200" y="890"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_filmsrv_val" value="&amp;lt;&amp;lt;use&amp;gt;&amp;gt;" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#666666;strokeWidth=1.3;edgeStyle=orthogonalEdgeStyle;rounded=1;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cls_film_srv" target="cls_val_rules">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="585" y="1410"/>
+              <mxPoint x="1415" y="1410"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_sesssrv_val" value="&amp;lt;&amp;lt;use&amp;gt;&amp;gt;" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#666666;strokeWidth=1.3;edgeStyle=orthogonalEdgeStyle;rounded=1;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cls_sess_srv" target="cls_val_rules">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_valrules_res" value="&amp;lt;&amp;lt;returns&amp;gt;&amp;gt;" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#666666;strokeWidth=1.3;edgeStyle=orthogonalEdgeStyle;rounded=1;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cls_val_rules" target="cls_val_result">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
