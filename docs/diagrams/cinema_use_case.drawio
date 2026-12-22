@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mxfile host="app.diagrams.net" modified="2026-12-22T18:00:00.000Z" agent="Mozilla/5.0" version="24.7.17" type="device">
+  <diagram id="cinema-use-case" name="Use Case — ИС Кинотеатр">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="&lt;b&gt;ДИАГРАММА ВАРИАНТОВ ИСПОЛЬЗОВАНИЯ (USE CASE DIAGRAM)&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 13px; color: #555555;'&gt;Информационная система «Кинотеатр» • C# (CinemaApp.Core) • Учебная практика по ПМ 01&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=18;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="220" y="20" width="960" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="sys_boundary" value="&lt;b&gt;Система: ИС «Кинотеатр» (Управление фильмами и сеансами)&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=center;spacingTop=10;fillColor=#ffffff;strokeColor=#333333;strokeWidth=2;fontSize=15;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="240" y="85" width="920" height="975" as="geometry"/>
+        </mxCell>
+        <mxCell id="mod_auth" value="&lt;b&gt;Модуль авторизации&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=14;spacingTop=8;fillColor=#EBF3FA;strokeColor=#B8D4EA;fontSize=13;fontColor=#1A3A5C;" vertex="1" parent="1">
+          <mxGeometry x="265" y="130" width="870" height="145" as="geometry"/>
+        </mxCell>
+        <mxCell id="mod_films" value="&lt;b&gt;Модуль управления фильмами&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=14;spacingTop=8;fillColor=#EDF7EE;strokeColor=#B7DFBA;fontSize=13;fontColor=#1D4B24;" vertex="1" parent="1">
+          <mxGeometry x="265" y="290" width="870" height="310" as="geometry"/>
+        </mxCell>
+        <mxCell id="mod_sessions" value="&lt;b&gt;Модуль управления сеансами&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=14;spacingTop=8;fillColor=#FFF4E5;strokeColor=#F3CFA0;fontSize=13;fontColor=#663C00;" vertex="1" parent="1">
+          <mxGeometry x="265" y="615" width="870" height="310" as="geometry"/>
+        </mxCell>
+        <mxCell id="mod_sys" value="&lt;b&gt;Системная логика и хранение&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=14;spacingTop=8;fillColor=#F5F5F5;strokeColor=#D6D6D6;fontSize=13;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="265" y="940" width="560" height="105" as="geometry"/>
+        </mxCell>
+        <mxCell id="legend_box" value="&lt;b&gt;Условные обозначения&lt;/b&gt;&lt;br&gt;&lt;br&gt;• Сплошная линия — ассоциация (взаимодействие)&lt;br&gt;• Пунктир &lt;i&gt;&amp;lt;&amp;lt;include&amp;gt;&amp;gt;&lt;/i&gt; — обязательное включение&lt;br&gt;• Пунктир &lt;i&gt;&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;&lt;/i&gt; — расширение при условии" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=12;spacingTop=8;fillColor=#FAFAFA;strokeColor=#CCCCCC;fontSize=11;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="845" y="940" width="290" height="105" as="geometry"/>
+        </mxCell>
+        <mxCell id="actor_admin" value="&lt;b&gt;Администратор&lt;br&gt;кинотеатра&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:11px; color:#555;'&gt;«kino» / «kin»&lt;/font&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#f5f5f5;strokeColor=#333333;strokeWidth=2;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="75" y="495" width="50" height="95" as="geometry"/>
+        </mxCell>
+        <mxCell id="actor_db" value="&lt;b&gt;Хранилище данных&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:11px; color:#555;'&gt;JSON-файлы / БД&lt;/font&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#f5f5f5;strokeColor=#333333;strokeWidth=2;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1220" y="495" width="110" height="95" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_login" value="Авторизоваться в системе&lt;br&gt;(Вход)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="300" y="162" width="240" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_exit" value="Выйти из приложения" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="300" y="218" width="240" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_check_creds" value="Проверить логин и пароль" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#555555;strokeWidth=1.2;fontSize=11;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="740" y="160" width="230" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_auth_err" value="Вывести сообщение об ошибке&lt;br&gt;и очистить поля" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#555555;strokeWidth=1.2;fontSize=11;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="740" y="212" width="250" height="46" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_film_view" value="Просматривать список фильмов" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="300" y="325" width="250" height="42" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_film_add" value="Добавить фильм" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="300" y="378" width="250" height="42" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_film_edit" value="Редактировать фильм" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="300" y="431" width="250" height="42" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_film_del" value="Удалить фильм" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="300" y="484" width="250" height="42" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_film_refresh" value="Обновить список фильмов" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="300" y="537" width="250" height="42" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_film_val" value="Валидировать данные фильма&lt;br&gt;&lt;font style='font-size:10px; color:#555;'&gt;(30–300 мин, 100–2000 ₽, 0+..18+)&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#555555;strokeWidth=1.2;fontSize=11;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="720" y="360" width="270" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_film_val_err" value="Подсветить поля и заблокировать&lt;br&gt;кнопку «Сохранить»" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#555555;strokeWidth=1.2;fontSize=11;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="720" y="430" width="270" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_film_confirm" value="Подтвердить удаление фильма&lt;br&gt;&lt;font style='font-size:10px; color:#555;'&gt;(диалог «Да / Нет»)&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#555555;strokeWidth=1.2;fontSize=11;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="720" y="496" width="270" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_sess_view" value="Просматривать расписание сеансов" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="300" y="650" width="250" height="42" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_sess_add" value="Добавить сеанс" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="300" y="703" width="250" height="42" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_sess_edit" value="Редактировать сеанс" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="300" y="756" width="250" height="42" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_sess_del" value="Удалить сеанс" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="300" y="809" width="250" height="42" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_sess_refresh" value="Обновить список сеансов" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="300" y="862" width="250" height="42" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_sess_val" value="Валидировать данные сеанса&lt;br&gt;&lt;font style='font-size:10px; color:#555;'&gt;(фильм, дата, время, зал, места)&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#555555;strokeWidth=1.2;fontSize=11;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="720" y="685" width="270" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_sess_val_err" value="Подсветить поля и показать&lt;br&gt;ошибку валидации" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#555555;strokeWidth=1.2;fontSize=11;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="720" y="755" width="270" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_sess_confirm" value="Подтвердить удаление сеанса&lt;br&gt;&lt;font style='font-size:10px; color:#555;'&gt;(диалог «Да / Нет»)&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#555555;strokeWidth=1.2;fontSize=11;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="720" y="821" width="270" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_storage" value="Сохранить / загрузить данные" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="295" y="978" width="240" height="46" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_exceptions" value="Перехватить исключение и&lt;br&gt;вывести сообщение пользователю" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="560" y="978" width="245" height="46" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_actor_1" value="" style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1.3;rounded=0;" edge="1" parent="1" source="actor_admin" target="uc_login">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_actor_2" value="" style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1.3;rounded=0;" edge="1" parent="1" source="actor_admin" target="uc_exit">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_actor_3" value="" style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1.3;rounded=0;" edge="1" parent="1" source="actor_admin" target="uc_film_view">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_actor_4" value="" style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1.3;rounded=0;" edge="1" parent="1" source="actor_admin" target="uc_film_add">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_actor_5" value="" style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1.3;rounded=0;" edge="1" parent="1" source="actor_admin" target="uc_film_edit">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_actor_6" value="" style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1.3;rounded=0;" edge="1" parent="1" source="actor_admin" target="uc_film_del">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_actor_7" value="" style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1.3;rounded=0;" edge="1" parent="1" source="actor_admin" target="uc_film_refresh">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_actor_8" value="" style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1.3;rounded=0;" edge="1" parent="1" source="actor_admin" target="uc_sess_view">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_actor_9" value="" style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1.3;rounded=0;" edge="1" parent="1" source="actor_admin" target="uc_sess_add">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_actor_10" value="" style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1.3;rounded=0;" edge="1" parent="1" source="actor_admin" target="uc_sess_edit">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_actor_11" value="" style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1.3;rounded=0;" edge="1" parent="1" source="actor_admin" target="uc_sess_del">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_actor_12" value="" style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1.3;rounded=0;" edge="1" parent="1" source="actor_admin" target="uc_sess_refresh">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_auth_inc" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#2B5B84;strokeWidth=1.3;fontSize=11;fontColor=#2B5B84;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="uc_login" target="uc_check_creds">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_auth_ext" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;&lt;br&gt;[неверный логин/пароль]" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#8C3B2B;strokeWidth=1.3;fontSize=11;fontColor=#8C3B2B;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="uc_auth_err" target="uc_login">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_fadd_val" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#2B5B84;strokeWidth=1.3;fontSize=11;fontColor=#2B5B84;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="uc_film_add" target="uc_film_val">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_fedit_val" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#2B5B84;strokeWidth=1.3;fontSize=11;fontColor=#2B5B84;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="uc_film_edit" target="uc_film_val">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_fval_err" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#8C3B2B;strokeWidth=1.3;fontSize=11;fontColor=#8C3B2B;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="uc_film_val_err" target="uc_film_val">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_fdel_conf" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#2B5B84;strokeWidth=1.3;fontSize=11;fontColor=#2B5B84;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="uc_film_del" target="uc_film_confirm">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_sadd_val" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#2B5B84;strokeWidth=1.3;fontSize=11;fontColor=#2B5B84;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="uc_sess_add" target="uc_sess_val">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_sedit_val" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#2B5B84;strokeWidth=1.3;fontSize=11;fontColor=#2B5B84;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="uc_sess_edit" target="uc_sess_val">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_sval_err" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#8C3B2B;strokeWidth=1.3;fontSize=11;fontColor=#8C3B2B;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="uc_sess_val_err" target="uc_sess_val">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_sdel_conf" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#2B5B84;strokeWidth=1.3;fontSize=11;fontColor=#2B5B84;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="uc_sess_del" target="uc_sess_confirm">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_storage_db" value="Чтение / запись (JsonRepository)" style="endArrow=open;startArrow=open;endSize=10;startSize=10;html=1;strokeColor=#333333;strokeWidth=1.4;rounded=1;edgeStyle=orthogonalEdgeStyle;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="uc_storage" target="actor_db">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="415" y="1075"/>
+              <mxPoint x="1275" y="1075"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
