@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mxfile host="app.diagrams.net" modified="2026-12-22T18:20:00.000Z" agent="Mozilla/5.0" version="24.7.17" type="device">
+  <diagram id="cinema-sequence-diagram" name="Диаграмма последовательности — ИС Кинотеатр">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1650" pageHeight="1250" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="&lt;b&gt;ДИАГРАММА ПОСЛЕДОВАТЕЛЬНОСТИ (UML SEQUENCE DIAGRAM) — ИС «Кинотеатр»&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:13px; color:#555555;'&gt;Сценарии: Авторизация и Добавление фильма (CinemaApp.Core) • Учебная практика по ПМ 01&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=18;fontColor=#1A1A1A;" vertex="1" parent="1">
+          <mxGeometry x="180" y="15" width="1300" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="frag_auth" value="&lt;b&gt;alt&lt;/b&gt; [Авторизация]" style="shape=umlFrame;whiteSpace=wrap;html=1;width=140;height=24;boundedLbl=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=4;fillColor=#F3F8FE;strokeColor=#6C8EBF;strokeWidth=1.5;fontSize=11;fontColor=#1A3A5C;" vertex="1" parent="1">
+          <mxGeometry x="50" y="290" width="620" height="195" as="geometry"/>
+        </mxCell>
+        <mxCell id="frag_auth_ok" value="&lt;b&gt;[логин == &quot;kino&quot; &amp;amp;&amp;amp; пароль == &quot;kin&quot;]&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#1D4B24;" vertex="1" parent="1">
+          <mxGeometry x="65" y="318" width="260" height="22" as="geometry"/>
+        </mxCell>
+        <mxCell id="frag_auth_div" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#6C8EBF;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="50" y="395" as="sourcePoint"/>
+            <mxPoint x="670" y="395" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="frag_auth_else" value="&lt;b&gt;[else — неверные данные]&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#8C2B2B;" vertex="1" parent="1">
+          <mxGeometry x="65" y="400" width="220" height="22" as="geometry"/>
+        </mxCell>
+        <mxCell id="frag_film" value="&lt;b&gt;alt&lt;/b&gt; [Результат валидации]" style="shape=umlFrame;whiteSpace=wrap;html=1;width=185;height=24;boundedLbl=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=4;fillColor=#F2FAF3;strokeColor=#82B366;strokeWidth=1.5;fontSize=11;fontColor=#1D4B24;" vertex="1" parent="1">
+          <mxGeometry x="50" y="745" width="1550" height="340" as="geometry"/>
+        </mxCell>
+        <mxCell id="frag_film_ok" value="&lt;b&gt;[ValidationResult.IsValid == true]&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#1D4B24;" vertex="1" parent="1">
+          <mxGeometry x="65" y="773" width="260" height="22" as="geometry"/>
+        </mxCell>
+        <mxCell id="frag_film_div" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#82B366;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="50" y="975" as="sourcePoint"/>
+            <mxPoint x="1600" y="975" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="frag_film_err" value="&lt;b&gt;[else — ошибка валидации (длительность / цена / пустые поля)]&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#8C2B2B;" vertex="1" parent="1">
+          <mxGeometry x="65" y="980" width="420" height="22" as="geometry"/>
+        </mxCell>
+        <mxCell id="sec_1" value="&lt;b&gt;1. Авторизация&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=11;fontColor=#1A3A5C;" vertex="1" parent="1">
+          <mxGeometry x="40" y="175" width="130" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="sec_2" value="&lt;b&gt;2. Добавление фильма&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=11;fontColor=#1D4B24;" vertex="1" parent="1">
+          <mxGeometry x="40" y="515" width="160" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="hdr_admin" value="&lt;b&gt;Администратор&lt;/b&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#F5F5F5;strokeColor=#333333;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="90" y="90" width="40" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="ftr_admin" value="&lt;b&gt;Администратор&lt;/b&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#F5F5F5;strokeColor=#333333;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="90" y="1140" width="40" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="ll_admin" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#777777;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="110" y="162" as="sourcePoint"/>
+            <mxPoint x="110" y="1140" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hdr_ui" value="&lt;b&gt;Интерфейс (UI)&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;'&gt;Окна приложения&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.5;fontSize=11;fontColor=#1A1A1A;" vertex="1" parent="1">
+          <mxGeometry x="265" y="96" width="150" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="ftr_ui" value="&lt;b&gt;Интерфейс (UI)&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;'&gt;Окна приложения&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.5;fontSize=11;fontColor=#1A1A1A;" vertex="1" parent="1">
+          <mxGeometry x="265" y="1144" width="150" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="ll_ui" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#777777;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="340" y="146" as="sourcePoint"/>
+            <mxPoint x="340" y="1140" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hdr_auth" value="&lt;b&gt;AuthService&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;'&gt;IAuthService&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE6CC;strokeColor=#D79B00;strokeWidth=1.5;fontSize=11;fontColor=#1A1A1A;" vertex="1" parent="1">
+          <mxGeometry x="505" y="96" width="150" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="ftr_auth" value="&lt;b&gt;AuthService&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;'&gt;IAuthService&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE6CC;strokeColor=#D79B00;strokeWidth=1.5;fontSize=11;fontColor=#1A1A1A;" vertex="1" parent="1">
+          <mxGeometry x="505" y="1144" width="150" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="ll_auth" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#777777;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="580" y="146" as="sourcePoint"/>
+            <mxPoint x="580" y="1140" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hdr_film_srv" value="&lt;b&gt;FilmService&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;'&gt;IFilmService&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE6CC;strokeColor=#D79B00;strokeWidth=1.5;fontSize=11;fontColor=#1A1A1A;" vertex="1" parent="1">
+          <mxGeometry x="755" y="96" width="150" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="ftr_film_srv" value="&lt;b&gt;FilmService&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;'&gt;IFilmService&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE6CC;strokeColor=#D79B00;strokeWidth=1.5;fontSize=11;fontColor=#1A1A1A;" vertex="1" parent="1">
+          <mxGeometry x="755" y="1144" width="150" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="ll_film_srv" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#777777;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="830" y="146" as="sourcePoint"/>
+            <mxPoint x="830" y="1140" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hdr_val" value="&lt;b&gt;ValidationRules&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;'&gt;&amp;lt;&amp;lt;static&amp;gt;&amp;gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;strokeWidth=1.5;fontSize=11;fontColor=#1A1A1A;" vertex="1" parent="1">
+          <mxGeometry x="1005" y="96" width="150" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="ftr_val" value="&lt;b&gt;ValidationRules&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;'&gt;&amp;lt;&amp;lt;static&amp;gt;&amp;gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;strokeWidth=1.5;fontSize=11;fontColor=#1A1A1A;" vertex="1" parent="1">
+          <mxGeometry x="1005" y="1144" width="150" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="ll_val" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#777777;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1080" y="146" as="sourcePoint"/>
+            <mxPoint x="1080" y="1140" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hdr_repo" value="&lt;b&gt;FilmRepository&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;'&gt;JsonRepository&amp;lt;Film&amp;gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;strokeWidth=1.5;fontSize=11;fontColor=#1A1A1A;" vertex="1" parent="1">
+          <mxGeometry x="1255" y="96" width="150" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="ftr_repo" value="&lt;b&gt;FilmRepository&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;'&gt;JsonRepository&amp;lt;Film&amp;gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;strokeWidth=1.5;fontSize=11;fontColor=#1A1A1A;" vertex="1" parent="1">
+          <mxGeometry x="1255" y="1144" width="150" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="ll_repo" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#777777;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1330" y="146" as="sourcePoint"/>
+            <mxPoint x="1330" y="1140" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hdr_json" value="&lt;b&gt;films.json&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;'&gt;Хранилище&lt;/font&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=10;fillColor=#F5F5F5;strokeColor=#555555;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1490" y="90" width="100" height="62" as="geometry"/>
+        </mxCell>
+        <mxCell id="ftr_json" value="&lt;b&gt;films.json&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;'&gt;Хранилище&lt;/font&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=10;fillColor=#F5F5F5;strokeColor=#555555;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1490" y="1140" width="100" height="62" as="geometry"/>
+        </mxCell>
+        <mxCell id="ll_json" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#777777;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1540" y="152" as="sourcePoint"/>
+            <mxPoint x="1540" y="1140" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="act_ui_1" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#444444;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="334" y="215" width="12" height="255" as="geometry"/>
+        </mxCell>
+        <mxCell id="act_auth_1" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#444444;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="574" y="255" width="12" height="185" as="geometry"/>
+        </mxCell>
+        <mxCell id="act_ui_2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#444444;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="334" y="555" width="12" height="515" as="geometry"/>
+        </mxCell>
+        <mxCell id="act_fsrv_2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#444444;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="824" y="625" width="12" height="415" as="geometry"/>
+        </mxCell>
+        <mxCell id="act_val_2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#444444;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="1074" y="665" width="12" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="act_repo_2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#444444;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="1324" y="805" width="12" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="m1" value="1. Ввести логин и пароль, нажать «Вход»" style="endArrow=block;endFill=1;endSize=8;html=1;strokeColor=#222222;strokeWidth=1.4;fontSize=11;fontColor=#1A1A1A;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="110" y="220" as="sourcePoint"/>
+            <mxPoint x="334" y="220" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m2" value="2. Login(login, password)" style="endArrow=block;endFill=1;endSize=8;html=1;strokeColor=#222222;strokeWidth=1.4;fontSize=11;fontColor=#1A1A1A;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="346" y="260" as="sourcePoint"/>
+            <mxPoint x="574" y="260" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m3" value="3. return true" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#1D4B24;strokeWidth=1.4;fontSize=11;fontColor=#1A1A1A;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="574" y="348" as="sourcePoint"/>
+            <mxPoint x="346" y="348" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m4" value="4. Открыть главное окно (закрыть окно входа)" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#1D4B24;strokeWidth=1.4;fontSize=11;fontColor=#1A1A1A;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="334" y="378" as="sourcePoint"/>
+            <mxPoint x="110" y="378" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m5" value="5. return false" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#8C2B2B;strokeWidth=1.4;fontSize=11;fontColor=#1A1A1A;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="574" y="430" as="sourcePoint"/>
+            <mxPoint x="346" y="430" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m6" value="6. Показать «Ошибка авторизации», очистить поля" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#8C2B2B;strokeWidth=1.4;fontSize=11;fontColor=#1A1A1A;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="334" y="462" as="sourcePoint"/>
+            <mxPoint x="110" y="462" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m7" value="7. Нажать «Добавить», заполнить поля и нажать «Сохранить»" style="endArrow=block;endFill=1;endSize=8;html=1;strokeColor=#222222;strokeWidth=1.4;fontSize=11;fontColor=#1A1A1A;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="110" y="560" as="sourcePoint"/>
+            <mxPoint x="334" y="560" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m8" value="8. Add(film : Film)" style="endArrow=block;endFill=1;endSize=8;html=1;strokeColor=#222222;strokeWidth=1.4;fontSize=11;fontColor=#1A1A1A;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="346" y="630" as="sourcePoint"/>
+            <mxPoint x="824" y="630" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m9" value="9. ValidateFilm(film)" style="endArrow=block;endFill=1;endSize=8;html=1;strokeColor=#222222;strokeWidth=1.4;fontSize=11;fontColor=#1A1A1A;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="836" y="670" as="sourcePoint"/>
+            <mxPoint x="1074" y="670" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m10" value="10. return ValidationResult" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#222222;strokeWidth=1.4;fontSize=11;fontColor=#1A1A1A;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1074" y="715" as="sourcePoint"/>
+            <mxPoint x="836" y="715" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m11" value="11. Add(film)" style="endArrow=block;endFill=1;endSize=8;html=1;strokeColor=#222222;strokeWidth=1.4;fontSize=11;fontColor=#1A1A1A;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="836" y="810" as="sourcePoint"/>
+            <mxPoint x="1324" y="810" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m12" value="12. SaveChanges() — запись JSON" style="endArrow=block;endFill=1;endSize=8;html=1;strokeColor=#222222;strokeWidth=1.4;fontSize=11;fontColor=#1A1A1A;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1336" y="845" as="sourcePoint"/>
+            <mxPoint x="1540" y="845" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m13" value="13. Файл обновлён (или AppException при ошибке)" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#222222;strokeWidth=1.4;fontSize=11;fontColor=#1A1A1A;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1540" y="885" as="sourcePoint"/>
+            <mxPoint x="1336" y="885" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m14" value="14. return ValidationResult.Ok()" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#1D4B24;strokeWidth=1.4;fontSize=11;fontColor=#1A1A1A;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="824" y="920" as="sourcePoint"/>
+            <mxPoint x="346" y="920" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m15" value="15. Закрыть диалог и обновить таблицу фильмов" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#1D4B24;strokeWidth=1.4;fontSize=11;fontColor=#1A1A1A;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="334" y="955" as="sourcePoint"/>
+            <mxPoint x="110" y="955" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m16" value="16. return ValidationResult (Errors)" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#8C2B2B;strokeWidth=1.4;fontSize=11;fontColor=#1A1A1A;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="824" y="1020" as="sourcePoint"/>
+            <mxPoint x="346" y="1020" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m17" value="17. Подсветить поля красным, заблокировать «Сохранить»" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#8C2B2B;strokeWidth=1.4;fontSize=11;fontColor=#1A1A1A;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="334" y="1058" as="sourcePoint"/>
+            <mxPoint x="110" y="1058" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
