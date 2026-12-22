@@ -1,175 +1,319 @@
-<?xml version="1.0" encoding="utf-8"?>
-<mxfile host="app.diagrams.net" modified="2026-12-22T18:00:00.000Z" agent="Mozilla/5.0" version="24.7.17" type="device">
+<mxfile host="Electron" agent="Mozilla/5.0">
   <diagram id="cinema-use-case" name="Use Case — ИС Кинотеатр">
-    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1696" dy="-24" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1100" math="0" shadow="0">
       <root>
-        <mxCell id="0"/>
-        <mxCell id="1" parent="0"/>
-        <mxCell id="title" value="&lt;b&gt;ДИАГРАММА ВАРИАНТОВ ИСПОЛЬЗОВАНИЯ (USE CASE DIAGRAM)&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 13px; color: #555555;'&gt;Информационная система «Кинотеатр» • C# (CinemaApp.Core) • Учебная практика по ПМ 01&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=18;fontColor=#1a1a1a;" vertex="1" parent="1">
-          <mxGeometry x="220" y="20" width="960" height="50" as="geometry"/>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-90" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="1180" width="480" x="300" y="1220" as="geometry" />
         </mxCell>
-        <mxCell id="sys_boundary" value="&lt;b&gt;Система: ИС «Кинотеатр» (Управление фильмами и сеансами)&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=center;spacingTop=10;fillColor=#ffffff;strokeColor=#333333;strokeWidth=2;fontSize=15;fontColor=#1a1a1a;" vertex="1" parent="1">
-          <mxGeometry x="240" y="85" width="920" height="975" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-55" connectable="0" parent="fnBAmBqdbNqKMWA0iD79-90" style="group;verticalAlign=top;" value="" vertex="1">
+          <mxGeometry height="180" width="480" as="geometry" />
         </mxCell>
-        <mxCell id="mod_auth" value="&lt;b&gt;Модуль авторизации&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=14;spacingTop=8;fillColor=#EBF3FA;strokeColor=#B8D4EA;fontSize=13;fontColor=#1A3A5C;" vertex="1" parent="1">
-          <mxGeometry x="265" y="130" width="870" height="145" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-17" parent="fnBAmBqdbNqKMWA0iD79-55" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;arcSize=11;glass=0;opacity=50;opacityGroup=1;verticalAlign=top;" value="Авторизация" vertex="1">
+          <mxGeometry height="180" width="480" as="geometry" />
         </mxCell>
-        <mxCell id="mod_films" value="&lt;b&gt;Модуль управления фильмами&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=14;spacingTop=8;fillColor=#EDF7EE;strokeColor=#B7DFBA;fontSize=13;fontColor=#1D4B24;" vertex="1" parent="1">
-          <mxGeometry x="265" y="290" width="870" height="310" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-11" edge="1" parent="fnBAmBqdbNqKMWA0iD79-55" source="fnBAmBqdbNqKMWA0iD79-2" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=1;flowAnimation=1;" target="fnBAmBqdbNqKMWA0iD79-4">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="mod_sessions" value="&lt;b&gt;Модуль управления сеансами&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=14;spacingTop=8;fillColor=#FFF4E5;strokeColor=#F3CFA0;fontSize=13;fontColor=#663C00;" vertex="1" parent="1">
-          <mxGeometry x="265" y="615" width="870" height="310" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-12" connectable="0" parent="fnBAmBqdbNqKMWA0iD79-11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=9;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#6c8ebf, #ededed);" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0008" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
         </mxCell>
-        <mxCell id="mod_sys" value="&lt;b&gt;Системная логика и хранение&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=14;spacingTop=8;fillColor=#F5F5F5;strokeColor=#D6D6D6;fontSize=13;fontColor=#333333;" vertex="1" parent="1">
-          <mxGeometry x="265" y="940" width="560" height="105" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-2" parent="fnBAmBqdbNqKMWA0iD79-55" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="&lt;div&gt;Авторизоваться в системе&lt;/div&gt;&lt;div&gt;(Вход)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="160" x="20" y="20" as="geometry" />
         </mxCell>
-        <mxCell id="legend_box" value="&lt;b&gt;Условные обозначения&lt;/b&gt;&lt;br&gt;&lt;br&gt;• Сплошная линия — ассоциация (взаимодействие)&lt;br&gt;• Пунктир &lt;i&gt;&amp;lt;&amp;lt;include&amp;gt;&amp;gt;&lt;/i&gt; — обязательное включение&lt;br&gt;• Пунктир &lt;i&gt;&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;&lt;/i&gt; — расширение при условии" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=12;spacingTop=8;fillColor=#FAFAFA;strokeColor=#CCCCCC;fontSize=11;fontColor=#333333;" vertex="1" parent="1">
-          <mxGeometry x="845" y="940" width="290" height="105" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-3" parent="fnBAmBqdbNqKMWA0iD79-55" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="Выйти из приложения" vertex="1">
+          <mxGeometry height="60" width="160" x="20" y="100" as="geometry" />
         </mxCell>
-        <mxCell id="actor_admin" value="&lt;b&gt;Администратор&lt;br&gt;кинотеатра&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:11px; color:#555;'&gt;«kino» / «kin»&lt;/font&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#f5f5f5;strokeColor=#333333;strokeWidth=2;fontSize=13;" vertex="1" parent="1">
-          <mxGeometry x="75" y="495" width="50" height="95" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-4" parent="fnBAmBqdbNqKMWA0iD79-55" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="Проверить логин и пароль" vertex="1">
+          <mxGeometry height="60" width="160" x="300" y="20" as="geometry" />
         </mxCell>
-        <mxCell id="actor_db" value="&lt;b&gt;Хранилище данных&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:11px; color:#555;'&gt;JSON-файлы / БД&lt;/font&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#f5f5f5;strokeColor=#333333;strokeWidth=2;fontSize=12;" vertex="1" parent="1">
-          <mxGeometry x="1220" y="495" width="110" height="95" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-13" edge="1" parent="fnBAmBqdbNqKMWA0iD79-55" source="fnBAmBqdbNqKMWA0iD79-5" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#f8cecc;strokeColor=#b85450;dashed=1;flowAnimation=1;" target="fnBAmBqdbNqKMWA0iD79-2">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="uc_login" value="Авторизоваться в системе&lt;br&gt;(Вход)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
-          <mxGeometry x="300" y="162" width="240" height="44" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-14" connectable="0" parent="fnBAmBqdbNqKMWA0iD79-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=9;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#b85450, #ededed);" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;&lt;div&gt;[неверный логин или пароль&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(184, 84, 80), rgb(237, 237, 237));&quot;&gt;]&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.0087" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
         </mxCell>
-        <mxCell id="uc_exit" value="Выйти из приложения" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
-          <mxGeometry x="300" y="218" width="240" height="40" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-5" parent="fnBAmBqdbNqKMWA0iD79-55" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="&lt;div&gt;Вывести сообщение об ошибке&lt;/div&gt;&lt;div&gt;и очистить поля&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="160" x="300" y="100" as="geometry" />
         </mxCell>
-        <mxCell id="uc_check_creds" value="Проверить логин и пароль" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#555555;strokeWidth=1.2;fontSize=11;fontColor=#222222;" vertex="1" parent="1">
-          <mxGeometry x="740" y="160" width="230" height="40" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-56" connectable="0" parent="fnBAmBqdbNqKMWA0iD79-90" style="group" value="" vertex="1">
+          <mxGeometry height="420" width="480" y="200" as="geometry" />
         </mxCell>
-        <mxCell id="uc_auth_err" value="Вывести сообщение об ошибке&lt;br&gt;и очистить поля" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#555555;strokeWidth=1.2;fontSize=11;fontColor=#222222;" vertex="1" parent="1">
-          <mxGeometry x="740" y="212" width="250" height="46" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-27" parent="fnBAmBqdbNqKMWA0iD79-56" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;arcSize=5;glass=0;opacity=50;opacityGroup=1;verticalAlign=top;" value="Управление фильмами" vertex="1">
+          <mxGeometry height="420" width="480" as="geometry" />
         </mxCell>
-        <mxCell id="uc_film_view" value="Просматривать список фильмов" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
-          <mxGeometry x="300" y="325" width="250" height="42" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-19" parent="fnBAmBqdbNqKMWA0iD79-56" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="Просматривать список фильмов" vertex="1">
+          <mxGeometry height="60" width="160" x="20" y="20" as="geometry" />
         </mxCell>
-        <mxCell id="uc_film_add" value="Добавить фильм" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
-          <mxGeometry x="300" y="378" width="250" height="42" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-20" parent="fnBAmBqdbNqKMWA0iD79-56" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="Добавить фильм" vertex="1">
+          <mxGeometry height="60" width="160" x="20" y="100" as="geometry" />
         </mxCell>
-        <mxCell id="uc_film_edit" value="Редактировать фильм" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
-          <mxGeometry x="300" y="431" width="250" height="42" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-21" parent="fnBAmBqdbNqKMWA0iD79-56" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="Редактировать фильм" vertex="1">
+          <mxGeometry height="60" width="160" x="20" y="180" as="geometry" />
         </mxCell>
-        <mxCell id="uc_film_del" value="Удалить фильм" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
-          <mxGeometry x="300" y="484" width="250" height="42" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-22" parent="fnBAmBqdbNqKMWA0iD79-56" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="Удалить фильм" vertex="1">
+          <mxGeometry height="60" width="160" x="20" y="260" as="geometry" />
         </mxCell>
-        <mxCell id="uc_film_refresh" value="Обновить список фильмов" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
-          <mxGeometry x="300" y="537" width="250" height="42" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-23" parent="fnBAmBqdbNqKMWA0iD79-56" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="Обновить список фильмов" vertex="1">
+          <mxGeometry height="60" width="160" x="20" y="340" as="geometry" />
         </mxCell>
-        <mxCell id="uc_film_val" value="Валидировать данные фильма&lt;br&gt;&lt;font style='font-size:10px; color:#555;'&gt;(30–300 мин, 100–2000 ₽, 0+..18+)&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#555555;strokeWidth=1.2;fontSize=11;fontColor=#222222;" vertex="1" parent="1">
-          <mxGeometry x="720" y="360" width="270" height="52" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-24" parent="fnBAmBqdbNqKMWA0iD79-56" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;fontSize=10;" value="&lt;div&gt;Валидировать данные фильма&lt;/div&gt;&lt;div&gt;(30–300 мин, 100–2000 ₽, 0+..18+)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="160" x="300" y="100" as="geometry" />
         </mxCell>
-        <mxCell id="uc_film_val_err" value="Подсветить поля и заблокировать&lt;br&gt;кнопку «Сохранить»" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#555555;strokeWidth=1.2;fontSize=11;fontColor=#222222;" vertex="1" parent="1">
-          <mxGeometry x="720" y="430" width="270" height="48" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-25" parent="fnBAmBqdbNqKMWA0iD79-56" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="&lt;div&gt;Подсветить поля и заблокировать&lt;/div&gt;&lt;div&gt;кнопку «Сохранить»&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="160" x="300" y="260" as="geometry" />
         </mxCell>
-        <mxCell id="uc_film_confirm" value="Подтвердить удаление фильма&lt;br&gt;&lt;font style='font-size:10px; color:#555;'&gt;(диалог «Да / Нет»)&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#555555;strokeWidth=1.2;fontSize=11;fontColor=#222222;" vertex="1" parent="1">
-          <mxGeometry x="720" y="496" width="270" height="48" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-26" parent="fnBAmBqdbNqKMWA0iD79-56" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="&lt;div&gt;Подтвердить удаление фильма&lt;/div&gt;&lt;div&gt;(диалог «Да / Нет»)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="160" x="300" y="340" as="geometry" />
         </mxCell>
-        <mxCell id="uc_sess_view" value="Просматривать расписание сеансов" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
-          <mxGeometry x="300" y="650" width="250" height="42" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-28" edge="1" parent="fnBAmBqdbNqKMWA0iD79-56" source="fnBAmBqdbNqKMWA0iD79-25" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#f8cecc;strokeColor=#b85450;dashed=1;flowAnimation=1;" target="fnBAmBqdbNqKMWA0iD79-24">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="762" y="180" as="sourcePoint" />
+            <mxPoint x="610" y="136" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
-        <mxCell id="uc_sess_add" value="Добавить сеанс" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
-          <mxGeometry x="300" y="703" width="250" height="42" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-29" connectable="0" parent="fnBAmBqdbNqKMWA0iD79-28" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=9;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#b85450, #ededed);" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry relative="1" x="0.0087" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
         </mxCell>
-        <mxCell id="uc_sess_edit" value="Редактировать сеанс" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
-          <mxGeometry x="300" y="756" width="250" height="42" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-32" edge="1" parent="fnBAmBqdbNqKMWA0iD79-56" source="fnBAmBqdbNqKMWA0iD79-21" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=1;flowAnimation=1;" target="fnBAmBqdbNqKMWA0iD79-24">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="510" y="130" as="sourcePoint" />
+            <mxPoint x="630" y="130" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
-        <mxCell id="uc_sess_del" value="Удалить сеанс" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
-          <mxGeometry x="300" y="809" width="250" height="42" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-33" connectable="0" parent="fnBAmBqdbNqKMWA0iD79-32" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=9;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#6c8ebf, #ededed);" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0008" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
         </mxCell>
-        <mxCell id="uc_sess_refresh" value="Обновить список сеансов" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
-          <mxGeometry x="300" y="862" width="250" height="42" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-34" edge="1" parent="fnBAmBqdbNqKMWA0iD79-56" source="fnBAmBqdbNqKMWA0iD79-22" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=1;flowAnimation=1;" target="fnBAmBqdbNqKMWA0iD79-26">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="570" y="210" as="sourcePoint" />
+            <mxPoint x="690" y="210" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
-        <mxCell id="uc_sess_val" value="Валидировать данные сеанса&lt;br&gt;&lt;font style='font-size:10px; color:#555;'&gt;(фильм, дата, время, зал, места)&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#555555;strokeWidth=1.2;fontSize=11;fontColor=#222222;" vertex="1" parent="1">
-          <mxGeometry x="720" y="685" width="270" height="52" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-35" connectable="0" parent="fnBAmBqdbNqKMWA0iD79-34" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=9;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#6c8ebf, #ededed);" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0008" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
         </mxCell>
-        <mxCell id="uc_sess_val_err" value="Подсветить поля и показать&lt;br&gt;ошибку валидации" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#555555;strokeWidth=1.2;fontSize=11;fontColor=#222222;" vertex="1" parent="1">
-          <mxGeometry x="720" y="755" width="270" height="48" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-36" edge="1" parent="fnBAmBqdbNqKMWA0iD79-56" source="fnBAmBqdbNqKMWA0iD79-20" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=1;flowAnimation=1;" target="fnBAmBqdbNqKMWA0iD79-24">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="520" y="240" as="sourcePoint" />
+            <mxPoint x="640" y="240" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
-        <mxCell id="uc_sess_confirm" value="Подтвердить удаление сеанса&lt;br&gt;&lt;font style='font-size:10px; color:#555;'&gt;(диалог «Да / Нет»)&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#555555;strokeWidth=1.2;fontSize=11;fontColor=#222222;" vertex="1" parent="1">
-          <mxGeometry x="720" y="821" width="270" height="48" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-37" connectable="0" parent="fnBAmBqdbNqKMWA0iD79-36" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=9;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#6c8ebf, #ededed);" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0008" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
         </mxCell>
-        <mxCell id="uc_storage" value="Сохранить / загрузить данные" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
-          <mxGeometry x="295" y="978" width="240" height="46" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-57" connectable="0" parent="fnBAmBqdbNqKMWA0iD79-90" style="group" value="" vertex="1">
+          <mxGeometry height="420" width="480" y="640" as="geometry" />
         </mxCell>
-        <mxCell id="uc_exceptions" value="Перехватить исключение и&lt;br&gt;вывести сообщение пользователю" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
-          <mxGeometry x="560" y="978" width="245" height="46" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-58" parent="fnBAmBqdbNqKMWA0iD79-57" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;arcSize=5;glass=0;opacity=50;opacityGroup=1;verticalAlign=top;" value="Управление сеансами" vertex="1">
+          <mxGeometry height="420" width="480" as="geometry" />
         </mxCell>
-        <mxCell id="e_actor_1" value="" style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1.3;rounded=0;" edge="1" parent="1" source="actor_admin" target="uc_login">
-          <mxGeometry relative="1" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-59" parent="fnBAmBqdbNqKMWA0iD79-57" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="Просматривать расписание сеансов" vertex="1">
+          <mxGeometry height="60" width="160" x="20" y="20" as="geometry" />
         </mxCell>
-        <mxCell id="e_actor_2" value="" style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1.3;rounded=0;" edge="1" parent="1" source="actor_admin" target="uc_exit">
-          <mxGeometry relative="1" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-60" parent="fnBAmBqdbNqKMWA0iD79-57" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="Добавить сеанс" vertex="1">
+          <mxGeometry height="60" width="160" x="20" y="100" as="geometry" />
         </mxCell>
-        <mxCell id="e_actor_3" value="" style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1.3;rounded=0;" edge="1" parent="1" source="actor_admin" target="uc_film_view">
-          <mxGeometry relative="1" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-61" parent="fnBAmBqdbNqKMWA0iD79-57" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="Редактировать сеанс" vertex="1">
+          <mxGeometry height="60" width="160" x="20" y="180" as="geometry" />
         </mxCell>
-        <mxCell id="e_actor_4" value="" style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1.3;rounded=0;" edge="1" parent="1" source="actor_admin" target="uc_film_add">
-          <mxGeometry relative="1" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-62" parent="fnBAmBqdbNqKMWA0iD79-57" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="Удалить сеанс" vertex="1">
+          <mxGeometry height="60" width="160" x="20" y="260" as="geometry" />
         </mxCell>
-        <mxCell id="e_actor_5" value="" style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1.3;rounded=0;" edge="1" parent="1" source="actor_admin" target="uc_film_edit">
-          <mxGeometry relative="1" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-63" parent="fnBAmBqdbNqKMWA0iD79-57" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="Обновить список сеансов" vertex="1">
+          <mxGeometry height="60" width="160" x="20" y="340" as="geometry" />
         </mxCell>
-        <mxCell id="e_actor_6" value="" style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1.3;rounded=0;" edge="1" parent="1" source="actor_admin" target="uc_film_del">
-          <mxGeometry relative="1" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-64" parent="fnBAmBqdbNqKMWA0iD79-57" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;fontSize=10;" value="&lt;div&gt;Валидировать данные сеанса&lt;/div&gt;&lt;div&gt;(фильм, дата, время, зал, места)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="160" x="300" y="100" as="geometry" />
         </mxCell>
-        <mxCell id="e_actor_7" value="" style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1.3;rounded=0;" edge="1" parent="1" source="actor_admin" target="uc_film_refresh">
-          <mxGeometry relative="1" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-65" parent="fnBAmBqdbNqKMWA0iD79-57" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="&lt;div&gt;Подсветить поля и показать&lt;/div&gt;&lt;div&gt;ошибку валидации&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="160" x="300" y="260" as="geometry" />
         </mxCell>
-        <mxCell id="e_actor_8" value="" style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1.3;rounded=0;" edge="1" parent="1" source="actor_admin" target="uc_sess_view">
-          <mxGeometry relative="1" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-66" parent="fnBAmBqdbNqKMWA0iD79-57" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="&lt;div&gt;Подтвердить удаление сеанса&lt;/div&gt;&lt;div&gt;(диалог «Да / Нет»)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="160" x="300" y="340" as="geometry" />
         </mxCell>
-        <mxCell id="e_actor_9" value="" style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1.3;rounded=0;" edge="1" parent="1" source="actor_admin" target="uc_sess_add">
-          <mxGeometry relative="1" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-67" edge="1" parent="fnBAmBqdbNqKMWA0iD79-57" source="fnBAmBqdbNqKMWA0iD79-65" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#f8cecc;strokeColor=#b85450;dashed=1;flowAnimation=1;" target="fnBAmBqdbNqKMWA0iD79-64">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="762" y="180" as="sourcePoint" />
+            <mxPoint x="610" y="136" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
-        <mxCell id="e_actor_10" value="" style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1.3;rounded=0;" edge="1" parent="1" source="actor_admin" target="uc_sess_edit">
-          <mxGeometry relative="1" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-68" connectable="0" parent="fnBAmBqdbNqKMWA0iD79-67" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=9;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#b85450, #ededed);" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry relative="1" x="0.0087" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
         </mxCell>
-        <mxCell id="e_actor_11" value="" style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1.3;rounded=0;" edge="1" parent="1" source="actor_admin" target="uc_sess_del">
-          <mxGeometry relative="1" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-69" edge="1" parent="fnBAmBqdbNqKMWA0iD79-57" source="fnBAmBqdbNqKMWA0iD79-61" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=1;flowAnimation=1;" target="fnBAmBqdbNqKMWA0iD79-64">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="510" y="130" as="sourcePoint" />
+            <mxPoint x="630" y="130" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
-        <mxCell id="e_actor_12" value="" style="endArrow=none;html=1;strokeColor=#333333;strokeWidth=1.3;rounded=0;" edge="1" parent="1" source="actor_admin" target="uc_sess_refresh">
-          <mxGeometry relative="1" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-70" connectable="0" parent="fnBAmBqdbNqKMWA0iD79-69" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=9;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#6c8ebf, #ededed);" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0008" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
         </mxCell>
-        <mxCell id="e_auth_inc" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#2B5B84;strokeWidth=1.3;fontSize=11;fontColor=#2B5B84;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="uc_login" target="uc_check_creds">
-          <mxGeometry relative="1" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-71" edge="1" parent="fnBAmBqdbNqKMWA0iD79-57" source="fnBAmBqdbNqKMWA0iD79-62" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=1;flowAnimation=1;" target="fnBAmBqdbNqKMWA0iD79-66">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="570" y="210" as="sourcePoint" />
+            <mxPoint x="690" y="210" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
-        <mxCell id="e_auth_ext" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;&lt;br&gt;[неверный логин/пароль]" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#8C3B2B;strokeWidth=1.3;fontSize=11;fontColor=#8C3B2B;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="uc_auth_err" target="uc_login">
-          <mxGeometry relative="1" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-72" connectable="0" parent="fnBAmBqdbNqKMWA0iD79-71" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=9;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#6c8ebf, #ededed);" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0008" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
         </mxCell>
-        <mxCell id="e_fadd_val" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#2B5B84;strokeWidth=1.3;fontSize=11;fontColor=#2B5B84;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="uc_film_add" target="uc_film_val">
-          <mxGeometry relative="1" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-73" edge="1" parent="fnBAmBqdbNqKMWA0iD79-57" source="fnBAmBqdbNqKMWA0iD79-60" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=1;flowAnimation=1;" target="fnBAmBqdbNqKMWA0iD79-64">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="520" y="240" as="sourcePoint" />
+            <mxPoint x="640" y="240" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
-        <mxCell id="e_fedit_val" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#2B5B84;strokeWidth=1.3;fontSize=11;fontColor=#2B5B84;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="uc_film_edit" target="uc_film_val">
-          <mxGeometry relative="1" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-74" connectable="0" parent="fnBAmBqdbNqKMWA0iD79-73" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=9;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#6c8ebf, #ededed);" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0008" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
         </mxCell>
-        <mxCell id="e_fval_err" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#8C3B2B;strokeWidth=1.3;fontSize=11;fontColor=#8C3B2B;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="uc_film_val_err" target="uc_film_val">
-          <mxGeometry relative="1" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-116" connectable="0" parent="fnBAmBqdbNqKMWA0iD79-90" style="group" value="" vertex="1">
+          <mxGeometry height="100" width="480" y="1080" as="geometry" />
         </mxCell>
-        <mxCell id="e_fdel_conf" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#2B5B84;strokeWidth=1.3;fontSize=11;fontColor=#2B5B84;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="uc_film_del" target="uc_film_confirm">
-          <mxGeometry relative="1" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-77" parent="fnBAmBqdbNqKMWA0iD79-116" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f5f5f5;strokeColor=#666666;arcSize=20;glass=0;opacity=50;opacityGroup=1;fontColor=#333333;verticalAlign=top;" value="Системная логика" vertex="1">
+          <mxGeometry height="100" width="480" as="geometry" />
         </mxCell>
-        <mxCell id="e_sadd_val" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#2B5B84;strokeWidth=1.3;fontSize=11;fontColor=#2B5B84;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="uc_sess_add" target="uc_sess_val">
-          <mxGeometry relative="1" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-80" parent="fnBAmBqdbNqKMWA0iD79-116" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="Сохранить / загрузить данные" vertex="1">
+          <mxGeometry height="60" width="160" x="20" y="20" as="geometry" />
         </mxCell>
-        <mxCell id="e_sedit_val" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#2B5B84;strokeWidth=1.3;fontSize=11;fontColor=#2B5B84;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="uc_sess_edit" target="uc_sess_val">
-          <mxGeometry relative="1" as="geometry"/>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-82" parent="fnBAmBqdbNqKMWA0iD79-116" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;fontSize=9;" value="&lt;div&gt;Перехватить исключение и&lt;/div&gt;&lt;div&gt;вывести сообщение пользователю&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="160" x="300" y="20" as="geometry" />
         </mxCell>
-        <mxCell id="e_sval_err" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#8C3B2B;strokeWidth=1.3;fontSize=11;fontColor=#8C3B2B;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="uc_sess_val_err" target="uc_sess_val">
-          <mxGeometry relative="1" as="geometry"/>
-        </mxCell>
-        <mxCell id="e_sdel_conf" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#2B5B84;strokeWidth=1.3;fontSize=11;fontColor=#2B5B84;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="uc_sess_del" target="uc_sess_confirm">
-          <mxGeometry relative="1" as="geometry"/>
-        </mxCell>
-        <mxCell id="e_storage_db" value="Чтение / запись (JsonRepository)" style="endArrow=open;startArrow=open;endSize=10;startSize=10;html=1;strokeColor=#333333;strokeWidth=1.4;rounded=1;edgeStyle=orthogonalEdgeStyle;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="uc_storage" target="actor_db">
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-99" edge="1" parent="1" source="fnBAmBqdbNqKMWA0iD79-89" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;endArrow=none;endFill=0;" target="fnBAmBqdbNqKMWA0iD79-2">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="415" y="1075"/>
-              <mxPoint x="1275" y="1075"/>
+              <mxPoint x="260" y="1800" />
+              <mxPoint x="260" y="1270" />
             </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-102" edge="1" parent="1" source="fnBAmBqdbNqKMWA0iD79-89" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;endArrow=none;endFill=0;" target="fnBAmBqdbNqKMWA0iD79-19">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="1800" />
+              <mxPoint x="260" y="1470" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-103" edge="1" parent="1" source="fnBAmBqdbNqKMWA0iD79-89" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;endArrow=none;endFill=0;" target="fnBAmBqdbNqKMWA0iD79-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="1800" />
+              <mxPoint x="260" y="1350" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-104" edge="1" parent="1" source="fnBAmBqdbNqKMWA0iD79-89" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;endArrow=none;endFill=0;" target="fnBAmBqdbNqKMWA0iD79-20">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="1800" />
+              <mxPoint x="260" y="1550" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-105" edge="1" parent="1" source="fnBAmBqdbNqKMWA0iD79-89" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;endArrow=none;endFill=0;" target="fnBAmBqdbNqKMWA0iD79-21">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="1800" />
+              <mxPoint x="260" y="1630" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-106" edge="1" parent="1" source="fnBAmBqdbNqKMWA0iD79-89" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;endArrow=none;endFill=0;" target="fnBAmBqdbNqKMWA0iD79-22">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="1800" />
+              <mxPoint x="260" y="1710" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-107" edge="1" parent="1" source="fnBAmBqdbNqKMWA0iD79-89" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;endArrow=none;endFill=0;" target="fnBAmBqdbNqKMWA0iD79-23">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="1800" />
+              <mxPoint x="260" y="1790" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-108" edge="1" parent="1" source="fnBAmBqdbNqKMWA0iD79-89" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;endArrow=none;endFill=0;" target="fnBAmBqdbNqKMWA0iD79-59">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="1800" />
+              <mxPoint x="260" y="1910" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-109" edge="1" parent="1" source="fnBAmBqdbNqKMWA0iD79-89" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;endArrow=none;endFill=0;" target="fnBAmBqdbNqKMWA0iD79-60">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="1800" />
+              <mxPoint x="260" y="1990" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-110" edge="1" parent="1" source="fnBAmBqdbNqKMWA0iD79-89" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;endArrow=none;endFill=0;" target="fnBAmBqdbNqKMWA0iD79-61">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="1800" />
+              <mxPoint x="260" y="2070" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-111" edge="1" parent="1" source="fnBAmBqdbNqKMWA0iD79-89" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;endArrow=none;endFill=0;" target="fnBAmBqdbNqKMWA0iD79-62">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="1800" />
+              <mxPoint x="260" y="2150" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-112" edge="1" parent="1" source="fnBAmBqdbNqKMWA0iD79-89" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;endArrow=none;endFill=0;" target="fnBAmBqdbNqKMWA0iD79-63">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="1800" />
+              <mxPoint x="260" y="2230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-89" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="Actor" vertex="1">
+          <mxGeometry height="60" width="30" x="190" y="1770" as="geometry" />
+        </mxCell>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-113" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="БД" vertex="1">
+          <mxGeometry height="60" width="80" x="820" y="1770" as="geometry" />
+        </mxCell>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-114" edge="1" parent="1" source="fnBAmBqdbNqKMWA0iD79-80" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Helvetica;fontSize=12;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;startArrow=classic;startFill=1;" target="fnBAmBqdbNqKMWA0iD79-113">
+          <mxGeometry relative="1" x="0.0367" as="geometry">
+            <Array as="points">
+              <mxPoint x="400" y="2420" />
+              <mxPoint x="860" y="2420" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fnBAmBqdbNqKMWA0iD79-115" connectable="0" parent="fnBAmBqdbNqKMWA0iD79-114" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=9;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Чтение\Запись" vertex="1">
+          <mxGeometry relative="1" x="-0.5054" as="geometry">
+            <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
       </root>
