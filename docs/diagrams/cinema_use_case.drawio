@@ -1,6 +1,6 @@
 <mxfile host="Electron" agent="Mozilla/5.0">
   <diagram id="cinema-use-case" name="Use Case — ИС Кинотеатр">
-    <mxGraphModel dx="1696" dy="-24" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="2277" dy="332" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -300,21 +300,8 @@
         <mxCell id="fnBAmBqdbNqKMWA0iD79-89" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="Actor" vertex="1">
           <mxGeometry height="60" width="30" x="190" y="1770" as="geometry" />
         </mxCell>
-        <mxCell id="fnBAmBqdbNqKMWA0iD79-113" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="БД" vertex="1">
-          <mxGeometry height="60" width="80" x="820" y="1770" as="geometry" />
-        </mxCell>
-        <mxCell id="fnBAmBqdbNqKMWA0iD79-114" edge="1" parent="1" source="fnBAmBqdbNqKMWA0iD79-80" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Helvetica;fontSize=12;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;startArrow=classic;startFill=1;" target="fnBAmBqdbNqKMWA0iD79-113">
-          <mxGeometry relative="1" x="0.0367" as="geometry">
-            <Array as="points">
-              <mxPoint x="400" y="2420" />
-              <mxPoint x="860" y="2420" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="fnBAmBqdbNqKMWA0iD79-115" connectable="0" parent="fnBAmBqdbNqKMWA0iD79-114" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=9;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Чтение\Запись" vertex="1">
-          <mxGeometry relative="1" x="-0.5054" as="geometry">
-            <mxPoint as="offset" />
-          </mxGeometry>
+        <mxCell id="ZsXPAnsG7uBVNahFmIFe-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;arcSize=4;" value="" vertex="1">
+          <mxGeometry height="1220" width="520" x="280" y="1200" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
