@@ -1,63 +1,35 @@
-<mxfile host="Electron" agent="5.0">
+<mxfile host="app.diagrams.net" modified="2026-12-23T15:18:00.000Z" agent="5.0" version="24.0.0" type="device">
   <diagram id="state-5-del-film" name="5. Удаление фильма">
-    <mxGraphModel dx="2846" dy="1790" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" value="&lt;b&gt;Диаграмма состояний: 5. Удаление фильма&lt;/b&gt;" vertex="1">
-          <mxGeometry height="30" width="660" x="250" y="20" as="geometry" />
-        </mxCell>
-        <mxCell id="st" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
-          <mxGeometry height="30" width="30" x="565" y="70" as="geometry" />
-        </mxCell>
-        <mxCell id="s1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;spacingLeft=6;spacingRight=6;" value="Фильм выбран в списке" vertex="1">
-          <mxGeometry height="50" width="230" x="465" y="140" as="geometry" />
-        </mxCell>
-        <mxCell id="s2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;spacingLeft=6;spacingRight=6;" value="Ожидание подтверждения&lt;br&gt;(Диалог «Да / Нет»)" vertex="1">
-          <mxGeometry height="60" width="230" x="465" y="240" as="geometry" />
-        </mxCell>
-        <mxCell id="s3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#f5f5f5;strokeColor=#666666;fontSize=12;spacingLeft=6;spacingRight=6;" value="Отмена удаления&lt;br&gt;(Диалог закрыт, данные без изменений)" vertex="1">
-          <mxGeometry height="60" width="240" x="120" y="240" as="geometry" />
-        </mxCell>
-        <mxCell id="s4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;spacingLeft=6;spacingRight=6;" value="Удаление записи из БД&lt;br&gt;(DELETE FROM Films WHERE Id = @id)" vertex="1">
-          <mxGeometry height="60" width="230" x="465" y="365" as="geometry" />
-        </mxCell>
-        <mxCell id="s5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;spacingLeft=6;spacingRight=6;" value="Ошибка удаления&lt;br&gt;(AppException / UserMessage)" vertex="1">
-          <mxGeometry height="60" width="230" x="880" y="365" as="geometry" />
-        </mxCell>
-        <mxCell id="s6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;spacingLeft=6;spacingRight=6;" value="Фильм удален&lt;br&gt;(Обновление списка фильмов)" vertex="1">
-          <mxGeometry height="60" width="230" x="465" y="490" as="geometry" />
-        </mxCell>
-        <mxCell id="en" parent="1" style="ellipse;shape=doubleEllipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
-          <mxGeometry height="30" width="30" x="565" y="605" as="geometry" />
-        </mxCell>
-        <mxCell id="e1" edge="1" parent="1" source="st" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;" target="s1" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="e2" edge="1" parent="1" source="s1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=classic;endFill=1;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;" target="s2" value="Нажата кнопка «Удалить»">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="e3" edge="1" parent="1" source="s2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;endArrow=classic;endFill=1;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;" target="s3" value="[выбрано «Нет»]">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="e4" edge="1" parent="1" source="s3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=classic;endFill=1;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;" target="en" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="e5" edge="1" parent="1" source="s2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=classic;endFill=1;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;" target="s4" value="[выбрано «Да»]">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="e6" edge="1" parent="1" source="s4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=classic;endFill=1;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;" target="s5" value="[ошибка выполнения SQL]">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="e7" edge="1" parent="1" source="s5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;endArrow=classic;endFill=1;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;" target="en" value="">
-          <mxGeometry relative="1" x="0.0017" as="geometry" />
-        </mxCell>
-        <mxCell id="e8" edge="1" parent="1" source="s4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=classic;endFill=1;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;" target="s6" value="[1 строка удалена]">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="e9" edge="1" parent="1" source="s6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;" target="en" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
+        <mxCell id="title" value="&lt;b&gt;Диаграмма состояний: 5. Удаление фильма&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" vertex="1" parent="1"><mxGeometry x="250" y="15" width="660" height="30" as="geometry" /></mxCell>
+        <mxCell id="st" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="565" y="60" width="30" height="30" as="geometry" /></mxCell>
+        <mxCell id="st_lbl" value="начало" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="600" y="62" width="60" height="25" as="geometry" /></mxCell>
+        <mxCell id="s1" value="Запрос подтверждения:&lt;br&gt;«Удалить запись о фильме &quot;[Название]&quot;?»" style="rounded=1;whiteSpace=wrap;html=1;arcSize=30;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.4;fontSize=12;spacingLeft=8;spacingRight=8;" vertex="1" parent="1"><mxGeometry x="435" y="130" width="290" height="55" as="geometry" /></mxCell>
+        <mxCell id="d_conf" value="" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.4;" vertex="1" parent="1"><mxGeometry x="560" y="230" width="40" height="40" as="geometry" /></mxCell>
+        <mxCell id="s_no" value="Закрытие диалога&lt;br&gt;(запись сохранена)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=30;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.4;fontSize=12;spacingLeft=8;spacingRight=8;" vertex="1" parent="1"><mxGeometry x="180" y="225" width="190" height="50" as="geometry" /></mxCell>
+        <mxCell id="en_no" value="" style="ellipse;shape=doubleEllipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="70" y="235" width="30" height="30" as="geometry" /></mxCell>
+        <mxCell id="en_no_lbl" value="конец" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="55" y="270" width="60" height="25" as="geometry" /></mxCell>
+        <mxCell id="s_del" value="Удаление записи о фильме из БД&lt;br&gt;(DELETE FROM Films WHERE Id = @id)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=30;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.4;fontSize=12;spacingLeft=8;spacingRight=8;" vertex="1" parent="1"><mxGeometry x="455" y="325" width="250" height="55" as="geometry" /></mxCell>
+        <mxCell id="d_sql" value="" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.4;" vertex="1" parent="1"><mxGeometry x="560" y="425" width="40" height="40" as="geometry" /></mxCell>
+        <mxCell id="s_err" value="Вывод сообщения об ошибке&lt;br&gt;(например, есть связанные сеансы)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=30;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.4;fontSize=12;spacingLeft=8;spacingRight=8;" vertex="1" parent="1"><mxGeometry x="800" y="417" width="240" height="55" as="geometry" /></mxCell>
+        <mxCell id="en_err" value="" style="ellipse;shape=doubleEllipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="1085" y="430" width="30" height="30" as="geometry" /></mxCell>
+        <mxCell id="en_err_lbl" value="конец" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="1070" y="465" width="60" height="25" as="geometry" /></mxCell>
+        <mxCell id="s_ok" value="Обновление списка фильмов&lt;br&gt;в главном окне" style="rounded=1;whiteSpace=wrap;html=1;arcSize=30;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.4;fontSize=12;spacingLeft=8;spacingRight=8;" vertex="1" parent="1"><mxGeometry x="465" y="525" width="230" height="55" as="geometry" /></mxCell>
+        <mxCell id="en_ok" value="" style="ellipse;shape=doubleEllipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="565" y="630" width="30" height="30" as="geometry" /></mxCell>
+        <mxCell id="en_ok_lbl" value="конец" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="600" y="632" width="60" height="25" as="geometry" /></mxCell>
+        <mxCell id="e1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=open;endFill=0;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="st" target="s1"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+        <mxCell id="e2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=open;endFill=0;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="s1" target="d_conf"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+        <mxCell id="e3" value="[нажата «Нет»]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;endArrow=open;endFill=0;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="d_conf" target="s_no"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+        <mxCell id="e4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;endArrow=open;endFill=0;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="s_no" target="en_no"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+        <mxCell id="e5" value="[нажата «Да»]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=open;endFill=0;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="d_conf" target="s_del"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+        <mxCell id="e6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=open;endFill=0;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="s_del" target="d_sql"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+        <mxCell id="e7" value="[ошибка SQL]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=open;endFill=0;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="d_sql" target="s_err"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+        <mxCell id="e8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=open;endFill=0;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="s_err" target="en_err"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+        <mxCell id="e9" value="[1 строка удалена]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=open;endFill=0;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="d_sql" target="s_ok"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+        <mxCell id="e10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=open;endFill=0;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="s_ok" target="en_ok"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
       </root>
     </mxGraphModel>
   </diagram>
