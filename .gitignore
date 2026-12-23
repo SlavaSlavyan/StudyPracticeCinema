@@ -1,1 +1,11 @@
 *.bkp
+
+# Временные файлы Microsoft Office
+~$*
+*.tmp
+~*.tmp
+~WRL*.tmp
+~WRL*.asd
+*.wbk
+*.xlk
+*.bak
