@@ -1,0 +1,118 @@
+<mxfile host="Electron">
+  <diagram id="d6fixed" name="6. Просмотр расписания сеансов">
+    <mxGraphModel dx="1138" dy="716" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1240" pageHeight="700" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;fontSize=18;align=center;verticalAlign=middle;" value="6. Просмотр расписания сеансов" vertex="1">
+          <mxGeometry height="40" width="1080" x="20" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="a" parent="1" style="shape=umlActor;html=1;verticalLabelPosition=bottom;verticalAlign=top;fontSize=11;" value="Администратор" vertex="1">
+          <mxGeometry height="58" width="20" x="100" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="w" parent="1" style="whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=11;" value="Интерфейс (WPF)" vertex="1">
+          <mxGeometry height="58" width="150" x="350" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="s" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFE6CC;strokeColor=#D79B00;fontSize=11;" value="SessionService" vertex="1">
+          <mxGeometry height="58" width="150" x="590" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="r" parent="1" style="whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=11;" value="SessionRepository" vertex="1">
+          <mxGeometry height="58" width="150" x="830" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="db" parent="1" style="shape=cylinder3;size=8;boundedLbl=1;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#555555;fontSize=11;" value="База данных&amp;lt;br&amp;gt;SQL" vertex="1">
+          <mxGeometry height="58" width="150" x="1070" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="life0" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#777777;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="110" y="140" as="sourcePoint" />
+            <mxPoint x="110" y="650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="life1" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#777777;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="425" y="140" as="sourcePoint" />
+            <mxPoint x="425" y="650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="life2" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#777777;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="665" y="140" as="sourcePoint" />
+            <mxPoint x="665" y="650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="life3" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#777777;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="905" y="140" as="sourcePoint" />
+            <mxPoint x="905" y="650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="life4" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#777777;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1145" y="140" as="sourcePoint" />
+            <mxPoint x="1145" y="650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aw" parent="1" style="fillColor=#FFFFFF;strokeColor=#444444;html=1;" value="" vertex="1">
+          <mxGeometry height="350" width="12" x="419" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="as" parent="1" style="fillColor=#FFFFFF;strokeColor=#444444;html=1;" value="" vertex="1">
+          <mxGeometry height="300" width="12" x="659" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="ar" parent="1" style="fillColor=#FFFFFF;strokeColor=#444444;html=1;" value="" vertex="1">
+          <mxGeometry height="220" width="12" x="899" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="adb" parent="1" style="fillColor=#FFFFFF;strokeColor=#444444;html=1;" value="" vertex="1">
+          <mxGeometry height="72" width="12" x="1139" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="m1" edge="1" parent="1" style="html=1;fontSize=11;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;" value="1. Открыть раздел «Сеансы» или нажать «Обновить»">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="125" y="220" as="sourcePoint" />
+            <mxPoint x="419" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m2" edge="1" parent="1" style="html=1;fontSize=11;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;" value="2. GetAllWithFilmNames()">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="431" y="255" as="sourcePoint" />
+            <mxPoint x="659" y="255" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m3" edge="1" parent="1" style="html=1;fontSize=11;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;" value="3. GetAllWithFilmNames()">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="671" y="290" as="sourcePoint" />
+            <mxPoint x="899" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m4" edge="1" parent="1" style="html=1;fontSize=8;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;" value="4. SELECT s.Id, s.FilmId, f.Title&amp;nbsp;&lt;div&gt;AS FilmTitle, s.Date, s.StartTime, s.Hall, s.FreeSeats&lt;br&gt;FROM Sessions s&amp;nbsp;&lt;/div&gt;&lt;div&gt;INNER JOIN Films f ON f.Id = s.FilmId&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="911" y="325" as="sourcePoint" />
+            <mxPoint x="1139" y="325" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m5" edge="1" parent="1" style="html=1;fontSize=11;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;endArrow=open;dashed=1;" value="5. Строки сеансов с FilmTitle">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1139" y="397" as="sourcePoint" />
+            <mxPoint x="911" y="397" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m6" edge="1" parent="1" style="html=1;fontSize=11;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;endArrow=open;dashed=1;" value="6. Список SessionWithFilmNameDto">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="899" y="433" as="sourcePoint" />
+            <mxPoint x="671" y="433" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m7" edge="1" parent="1" style="html=1;fontSize=11;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;endArrow=open;dashed=1;" value="7. Список сеансов с названиями фильмов">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="659" y="505" as="sourcePoint" />
+            <mxPoint x="431" y="505" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m8" edge="1" parent="1" style="html=1;fontSize=11;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;endArrow=open;dashed=1;" value="8. Показать расписание">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="419" y="577" as="sourcePoint" />
+            <mxPoint x="125" y="577" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
